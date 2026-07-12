@@ -1,4 +1,4 @@
-package com.abcd.userservice.modal;
+package com.abcd.userservice.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
